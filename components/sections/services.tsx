@@ -2,15 +2,16 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Truck, Package, Check, MoveRight, Phone, Boxes, Grid2X2, LayoutGrid } from 'lucide-react'
+import { ArrowUpRight, Truck, Package, Check, MoveRight, Phone, Boxes, Grid2X2, LayoutGrid, Mail } from 'lucide-react'
 
 const services = [
-  { title: 'Mudanzas a todo el país', text: 'Flota de última generación y trato cordial. Profesionales capacitados para traslado de hogares y empresas (Telecomunicaciones, Textil).', icon: Truck, wide: true },
-  { title: 'Recepción y almacenaje', text: 'Almacén Central con playón exclusivo para la recepción de carga y espacios totalmente seguros.', icon: Package },
-  { title: 'Preparación de pedidos', text: 'Preparación de pedidos especializada para despachos rápidos y seguros a todo el país.', icon: Check },
-  { title: 'Distribución nacional', text: 'Entregas en Capital y GBA con móviles exclusivos. Envíos al País a través de Expresos de primera línea.', icon: MoveRight },
-  { title: 'Gestión de inventarios', text: 'Desarrollo de control de stock con tecnologías de última generación.', icon: Boxes },
-  { title: 'Atención al cliente', text: 'Ejecutivos de cuenta en constante comunicación con cada cliente para soluciones a medida.', icon: Phone },
+  { title: 'Traslado para empresas', text: 'Logística corporativa y distribución adaptada a las necesidades de PyMEs y grandes empresas.', icon: Truck, wide: true },
+  { title: 'Mudanzas empresariales y particulares', text: 'Profesionales capacitados para el traslado seguro de oficinas, corporaciones y hogares a todo el país.', icon: Package },
+  { title: 'Distribución nacional', text: 'Entregas en Capital y GBA con móviles exclusivos. Envíos al interior a través de expresos de primera línea.', icon: MoveRight },
+  { title: 'Traslado de músicos y equipos', text: 'Servicio especializado para el movimiento de instrumentos y equipamiento técnico con máxima seguridad.', icon: Boxes },
+  { title: 'Recepción y almacenaje', text: 'Almacén central con playón exclusivo para recepción de carga y espacios controlados.', icon: Check },
+  { title: 'Fletes y mini-fletes', text: 'Unidades livianas para entregas rápidas y ágiles en C.A.B.A. y todo el país, monitorizadas satelitalmente.', icon: Phone },
+  { title: 'Mensajería', text: 'Servicio ágil de mensajería empresarial para el envío de documentación y paquetería.', icon: Mail },
 ]
 
 export function Services() {

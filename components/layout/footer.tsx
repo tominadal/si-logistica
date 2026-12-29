@@ -14,9 +14,18 @@ export function Footer() {
         <p className="text-[11px] opacity-60">© {new Date().getFullYear()} SI Logística. Hecho para mover.</p>
       </div>
       
-      <div className="flex flex-1 justify-around text-[13px] opacity-80 font-mono">
-        <a href="tel:+541160010784" className="hover:text-[var(--orange)] transition-colors">(011) 15 6001 0784</a>
-        <a href="mailto:info@silogistica.com.ar" className="hover:text-[var(--orange)] transition-colors">info@silogistica.com.ar</a>
+      <div className="flex flex-1 justify-around text-[13px] opacity-80 font-mono items-center gap-4 flex-wrap">
+        <div className="flex flex-col text-center">
+          <span className="font-sans text-[10px] uppercase opacity-50 tracking-wider">Responsable</span>
+          <span className="font-sans font-medium">Pablo Zúgaro</span>
+        </div>
+        <div className="flex flex-col text-center">
+          <a href="tel:+541160010784" className="hover:text-[var(--orange)] transition-colors">(011) 15 6001 0784</a>
+          <a href="tel:+541160237453" className="hover:text-[var(--orange)] transition-colors">(011) 15 6023 7453</a>
+        </div>
+        <div className="flex flex-col text-center">
+          <a href="mailto:info@silogistica.com.ar" className="hover:text-[var(--orange)] transition-colors">info@silogistica.com.ar</a>
+        </div>
       </div>
 
       <div className="footer-links">

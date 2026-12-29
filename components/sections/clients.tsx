@@ -15,6 +15,7 @@ export function Clients() {
     { name: 'REVER PASS', url: createLogoSvg('REVER PASS', 'Impact, sans-serif', '#d31145') },
     { name: 'Old Bridge', url: createLogoSvg('Old Bridge', 'Times New Roman, serif', '#000000') },
     { name: 'OPQ MANÍ', url: createLogoSvg('OPQ MANÍ', 'Comic Sans MS, cursive', '#009933') },
+    { name: 'Urban Cow', url: createLogoSvg('Urban Cow', 'Arial, sans-serif', '#000000') },
   ]
   
   // Duplicamos para que la cinta infinita sea fluida
